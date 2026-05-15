@@ -1,0 +1,10 @@
+const car = { 
+        brand: "Toyota",
+        year: 2020,
+        color: "Black"
+};
+console.log(car.brand);
+console.log(car.year);
+console.log(car.color);
+
+console.log("\n"+car.brand+"\n" + car.year+"\n" + car.color +"\n");

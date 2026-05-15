@@ -1,0 +1,13 @@
+function declaration
+
+        function subtract(num1,num2){
+        return num1 - num2;
+     fo
+function Expression
+
+        const result = function(){
+        console.log("I am a function")
+    }
+    result();
+
+    
